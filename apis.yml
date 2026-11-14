@@ -1,4 +1,4 @@
-aid: wispr-ai
+aid: wisprflow-ai
 name: Wispr AI
 description: Wispr AI is the company behind Wispr Flow, an AI voice-to-text dictation
   product that turns natural speech into polished, formatted text in any application
@@ -8,7 +8,7 @@ description: Wispr AI is the company behind Wispr Flow, an AI voice-to-text dict
   Type II, ISO 27001, and HIPAA attestations, and operates a public backend API at
   api.wisprflow.ai whose OpenAPI describes authentication, dictionary, teams, history,
   notes, and payments surfaces used by its clients.
-url: https://raw.githubusercontent.com/api-evangelist/wispr-ai/refs/heads/main/apis.yml
+url: https://raw.githubusercontent.com/api-evangelist/wisprflow-ai/refs/heads/main/apis.yml
 deliveryModel:
   model: saas
   open_source: false
@@ -36,7 +36,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/683c611aba65ade013982bcd_wispr-og-min.jpg
 x-type: company
@@ -663,3 +663,13 @@ common:
   url: skills/_index.yml
 - type: DeveloperPortal
   url: https://wisprflow.ai/developers
+- type: UsageTerms
+  url: terms/wisprflow-ai-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/wisprflow-ai-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/wisprflow-ai-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/wisprflow-ai-ai-preferences.yml
+- type: DataLicense
+  url: data-license/wisprflow-ai-data-license.yml
