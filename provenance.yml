@@ -350,6 +350,9 @@ artifacts:
   kin/checks-2026-10-17T153854.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-17T211151.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -414,6 +417,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-17T153854.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/wispr-ai-lifecycle.yml:

@@ -71,7 +71,7 @@ rate_limit_statements:
 - Free accounts have a weekly meeting limit
 - Quick recordings under five minutes don't count toward your limit
 x-canonical:
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - free
