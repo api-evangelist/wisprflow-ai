@@ -344,6 +344,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/wisprflow-ai-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
@@ -351,6 +354,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-17T211151.yml:
@@ -429,6 +435,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/wispr-ai-lifecycle.yml:
@@ -1218,6 +1227,9 @@ artifacts:
   security/wispr-ai-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  security/wisprflow-ai-domain-security.yml:
+    method: unknown
+    evidence: no authorship recorded
   skills/_index.yml:
     method: generated
     evidence: declared in the artifact
